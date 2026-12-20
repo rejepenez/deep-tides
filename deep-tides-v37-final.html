@@ -354,16 +354,16 @@ ppm:30,worldM:1000,startLimitM:200,horizon:.56,
 label:'Daha uzağa yelken açmak için limanda tekneni yükselt',
 BOATS:[
 {n:'Ahşap Sal',cost:0,maxDist:200,speed:1,col:'#b2824f'},
-{n:'Motorlu Sandal',cost:300,maxDist:500,speed:1.5,col:'#2f7fc4'},
-{n:'Çelik Trol Teknesi',cost:2000,maxDist:800,speed:2,col:'#c9341f'},
-{n:'Abisal Gemi',cost:5600,maxDist:1000,speed:2.6,col:'#5aa4d8'}],
-ROD_COST:[0,160,880,2200,4800],ROD_CAP:[4,6,8,10,13],LINE_COST:[0,140,800,2000,4400],LINE_DEPTH:[60,110,170,240,330],
-KNIFE_COST:[0,240,1280,3000],
+{n:'Motorlu Sandal',cost:450,maxDist:500,speed:1.5,col:'#2f7fc4'},
+{n:'Çelik Trol Teknesi',cost:3750,maxDist:800,speed:2,col:'#c9341f'},
+{n:'Abisal Gemi',cost:10500,maxDist:1000,speed:2.6,col:'#5aa4d8'}],
+ROD_COST:[0,240,1320,3300,7200],ROD_CAP:[4,6,8,10,13],LINE_COST:[0,210,1200,3000,6600],LINE_DEPTH:[60,110,170,240,330],
+KNIFE_COST:[0,360,1920,4500],
 LURES:[
 {id:'basic',n:'Klasik Şamandıra',cost:0,col:'#ff4a4a',fx:'Etki yok',desc:'Standart kırmızı-beyaz yem. Güvenilir ve bedava, özel etkisi yok.'},
-{id:'glow',n:'Abisal Parıltı Yemi',cost:360,col:'#4be8ff',glowM:120,fx:'Derin su ışık halesi',desc:'Kancanın çevresinde sıcak bir sualtı ışık halesi yayar ve karanlık derin denizi aydınlatır (120 m+).'},
-{id:'scent',n:'Kupa Kokulu Yem',cost:1680,col:'#ffc83d',large:.45,pull:300,fx:'+%45 büyük balık',desc:'Büyük balık türlerinin çıkma şansı +%45; yakındaki balıkları da hafifçe kancaya çeker.'},
-{id:'pulse',n:'Elektro-Darbe Yemi',cost:3400,col:'#58e6ff',hit:.35,repel:210,fx:'+%35 yakalama alanı',desc:'Çıkış sırasında denizanalarını kancadan uzaklaştırır ve balık yakalama alanını %35 genişletir.'}],
+{id:'glow',n:'Abisal Parıltı Yemi',cost:540,col:'#4be8ff',glowM:120,fx:'Derin su ışık halesi',desc:'Kancanın çevresinde sıcak bir sualtı ışık halesi yayar ve karanlık derin denizi aydınlatır (120 m+).'},
+{id:'scent',n:'Kupa Kokulu Yem',cost:2520,col:'#ffc83d',large:.45,pull:300,fx:'+%45 büyük balık',desc:'Büyük balık türlerinin çıkma şansı +%45; yakındaki balıkları da hafifçe kancaya çeker.'},
+{id:'pulse',n:'Elektro-Darbe Yemi',cost:5100,col:'#58e6ff',hit:.35,repel:210,fx:'+%35 yakalama alanı',desc:'Çıkış sırasında denizanalarını kancadan uzaklaştırır ve balık yakalama alanını %35 genişletir.'}],
 boat:{accel:9,drag:.9,maxV:7,halfM:2.1,soft:14,push:13,bounce:.4},
 cam:{lead:.4,follow:3.2,frame:.4,followY:2.6},maxDepth:60,hookCapacity:4,jelly:{cap:9,minM:9,hitR:15,zapCd:1.1},
 fish:{dpm:14,sink:7,reel:12,reelFull:28,steer:7,reach:20,pts:22,slack:1.06,current:34},
@@ -1438,10 +1438,10 @@ const FISH_SPECIES=[
 {id:'fih',isMeme:true,sizeClass:'medium',pw:1.12,name:'Fih',sh:'Fih',zone:0,depth:[18,82],bias:.45,minHudM:6,len:86,height:48,topColor:'#6d8ca6',bellyColor:'#dce6ee',finColor:'#9bb1c4',accent:'#f4f7fa',accent2:'#1a2430',glowColor:'#b7e0ff',eye:'#ffffff',pattern:'sheen',glow:.7,scales:false,w:1.6,cap:2,speed:34,sway:.35,tf:6.2,size:[.92,1.12],shape:{e1:.46,e2:.72,bt:.96,pd:.24},dorsal:[.28,.74,.34],anal:[.58,.78,.26],pect:.55,tail:{k:'round',l:.26,h:.78},eyeR:.2},
 {id:'bsodfish',isMeme:true,minHudM:110,sizeClass:'large',pw:1.22,name:'Mavi Ekran Balığı',sh:'Mavi Ekran',zone:3,depth:[150,250],bias:.65,len:152,height:34,topColor:'#0a4f9a',bellyColor:'#5aa8ee',finColor:'#0078d7',accent:'#ffffff',accent2:'#031a35',glowColor:'#2aa0ff',eye:'#ffffff',pattern:'sheen',glow:.85,scales:false,w:2.1,cap:1,speed:26,sway:0.6,tf:3.2,size:[.92,1.12],shape:{e1:.35,e2:.88,bt:1,pd:.1},dorsal:[.22,.94,.3],anal:[.34,.94,.26],pect:0.35,tail:{k:'round',l:.14,h:.45,n:.4},eyeR:0.14},
 {id:'stonksfish',isMeme:true,minHudM:110,sizeClass:'large',pw:1.28,name:'Stonks Ok Balığı',sh:'Stonks',zone:3,depth:[165,260],bias:.72,len:162,height:50,topColor:'#0e3b2a',bellyColor:'#7cf2b0',finColor:'#22ff7a',accent:'#ffffff',accent2:'#03140d',glowColor:'#22ff7a',eye:'#ffffff',pattern:'sheen',glow:.85,scales:false,w:3.0,cap:1,speed:46,sway:0.45,tf:5,size:[.92,1.12],shape:{e1:.55,e2:.9,bt:1,pd:.14},dorsal:[.2,.5,.8],anal:[.62,.78,.35],pect:0.6,tail:{k:'fork',l:.24,h:1,n:.4},eyeR:0.14},
-{id:'marlin',isBoss:true,sizeClass:'large',gold:120,pw:1.1,res:1.5,name:'Dev Altın Marlin',sh:'Marlin',zone:0,depth:[40,220],bias:.6,len:220,height:58,topColor:'#b87a0c',bellyColor:'#fff0b0',finColor:'#f2a81c',accent:'#fff3a0',accent2:'#6a4200',glowColor:'#ffd84a',eye:'#fff0b0',pattern:'marlin',glow:.6,w:1,cap:1,speed:62,sway:.45,tf:6,size:[1,1.1],ext:.3,off:-.13,shape:{e1:.6,e2:.95,bt:1,pd:.14},dorsal:[.18,.62,.95],anal:[.62,.76,.4],pect:.7,tail:{k:'fork',l:.26,h:1.2,n:.35}},
-{id:'manta',isBoss:true,sizeClass:'large',gold:280,pw:1.15,res:1.65,name:'Devasa Manta Vatozu',sh:'Vatoz',zone:1,depth:[60,240],bias:.6,len:190,height:70,topColor:'#26386a',bellyColor:'#e4ecfa',finColor:'#31477f',accent:'#ffd86a',accent2:'#101a38',glowColor:'#ffd84a',eye:'#ffe27a',pattern:'spots',glow:.6,w:1,cap:1,speed:30,sway:.25,tf:3,size:[1,1.12],ext:.25,off:.1,scales:false,eyeR:.14,shape:{e1:.4,e2:.8,bt:.95,pd:.08},pect:0,tail:{k:'fork',l:.08,h:.3,n:.7}},
-{id:'leviathan',isBoss:true,sizeClass:'large',gold:600,pw:1.2,res:1.8,name:'Abisal Leviathan Yılanbalığı',sh:'Yılanbalığı',zone:2,depth:[110,260],bias:.7,len:340,height:44,topColor:'#10283a',bellyColor:'#2f6a72',finColor:'#1d8a8a',accent:'#ffd84a',accent2:'#050f18',glowColor:'#ffd84a',eye:'#ffe27a',pattern:'ribbon',glow:.7,w:1,cap:1,speed:34,sway:.7,tf:4,size:[1,1.1],sw:7,eyeR:.24,shape:{e1:.4,e2:.45,bt:1,pd:.22},dorsal:[.12,.98,.4],anal:[.4,.96,.3],pect:.5,tail:{k:'round',l:.1,h:.9}},
-{id:'kraken',isBoss:true,sizeClass:'large',gold:1200,pw:1.25,res:2,name:'Kadim Kraken Kalamarı',sh:'Kalamar',zone:3,depth:[130,264],bias:.8,len:210,height:84,topColor:'#6a1438',bellyColor:'#d0587a',finColor:'#a82a58',accent:'#ffd86a',accent2:'#2a0414',glowColor:'#ffd84a',eye:'#ffe27a',pattern:'spots',glow:.7,w:1,cap:1,speed:22,sway:.3,tf:3.4,size:[1,1.1],ext:.35,off:.16,scales:false,eyeR:.3,eyeT:.3,shape:{e1:.75,e2:.45,bt:1,pd:.5},dorsal:[.02,.3,.5],anal:[.02,.3,.5],pect:0,tail:{k:'round',l:.08,h:.45}}
+{id:'marlin',isBoss:true,sizeClass:'large',gold:168,pw:1.1,res:1.5,name:'Dev Altın Marlin',sh:'Marlin',zone:0,depth:[40,220],bias:.6,len:220,height:58,topColor:'#b87a0c',bellyColor:'#fff0b0',finColor:'#f2a81c',accent:'#fff3a0',accent2:'#6a4200',glowColor:'#ffd84a',eye:'#fff0b0',pattern:'marlin',glow:.6,w:1,cap:1,speed:62,sway:.45,tf:6,size:[1,1.1],ext:.3,off:-.13,shape:{e1:.6,e2:.95,bt:1,pd:.14},dorsal:[.18,.62,.95],anal:[.62,.76,.4],pect:.7,tail:{k:'fork',l:.26,h:1.2,n:.35}},
+{id:'manta',isBoss:true,sizeClass:'large',gold:392,pw:1.15,res:1.65,name:'Devasa Manta Vatozu',sh:'Vatoz',zone:1,depth:[60,240],bias:.6,len:190,height:70,topColor:'#26386a',bellyColor:'#e4ecfa',finColor:'#31477f',accent:'#ffd86a',accent2:'#101a38',glowColor:'#ffd84a',eye:'#ffe27a',pattern:'spots',glow:.6,w:1,cap:1,speed:30,sway:.25,tf:3,size:[1,1.12],ext:.25,off:.1,scales:false,eyeR:.14,shape:{e1:.4,e2:.8,bt:.95,pd:.08},pect:0,tail:{k:'fork',l:.08,h:.3,n:.7}},
+{id:'leviathan',isBoss:true,sizeClass:'large',gold:840,pw:1.2,res:1.8,name:'Abisal Leviathan Yılanbalığı',sh:'Yılanbalığı',zone:2,depth:[110,260],bias:.7,len:340,height:44,topColor:'#10283a',bellyColor:'#2f6a72',finColor:'#1d8a8a',accent:'#ffd84a',accent2:'#050f18',glowColor:'#ffd84a',eye:'#ffe27a',pattern:'ribbon',glow:.7,w:1,cap:1,speed:34,sway:.7,tf:4,size:[1,1.1],sw:7,eyeR:.24,shape:{e1:.4,e2:.45,bt:1,pd:.22},dorsal:[.12,.98,.4],anal:[.4,.96,.3],pect:.5,tail:{k:'round',l:.1,h:.9}},
+{id:'kraken',isBoss:true,sizeClass:'large',gold:1680,pw:1.25,res:2,name:'Kadim Kraken Kalamarı',sh:'Kalamar',zone:3,depth:[130,264],bias:.8,len:210,height:84,topColor:'#6a1438',bellyColor:'#d0587a',finColor:'#a82a58',accent:'#ffd86a',accent2:'#2a0414',glowColor:'#ffd84a',eye:'#ffe27a',pattern:'spots',glow:.7,w:1,cap:1,speed:22,sway:.3,tf:3.4,size:[1,1.1],ext:.35,off:.16,scales:false,eyeR:.3,eyeT:.3,shape:{e1:.75,e2:.45,bt:1,pd:.5},dorsal:[.02,.3,.5],anal:[.02,.3,.5],pect:0,tail:{k:'round',l:.08,h:.45}}
 ];
 const hexc=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
 FISH_SPECIES.forEach(s=>{s.c={};for(const k of ['topColor','bellyColor','finColor','accent','accent2','eye','tailColor','glowColor'])if(s[k])s.c[k]=hexc(s[k]);const q=s.shape,tp=q.e1/(q.e1+q.e2);q.gm=Math.pow(tp,q.e1)*Math.pow(1-tp,q.e2)});
@@ -1593,7 +1593,7 @@ FP.filled=true;
 if((FP.bt-=dt)<=0){
 FP.bt=4;const F=S.fish;
 const busy=L.some(f=>f.sp.isBoss)||F.hk.some(f=>f.sp.isBoss)||!!S.st;
-if(!busy&&Math.random()<(S.lure==='scent'?.2:.14))spawnBoss();
+if(!busy&&Math.random()<(S.lure==='scent'?.05:.014))spawnBoss();
 }
 for(const f of L)moveFish(f,dt);
 const G=FP.ghosts;for(let i=G.length-1;i>=0;i--){const f=G[i];moveFish(f,dt);if(f.x<lo||f.x>hi||f.y<yt||f.y>yb)G.splice(i,1)}
@@ -1699,7 +1699,7 @@ goldEl.classList.remove('bump');void goldEl.offsetWidth;goldEl.classList.add('bu
 function coreWbNext(){
 if(!WB.on||WB.tr<1)return;
 const pct=WB.tot?WB.cln/WB.tot:1,pf=WB.perf&&pct>=.995,bm=pf?1.5:pct>=.85?1.2:0,
-val=Math.max(1,Math.round(wbVal(WB.q[WB.i])*Math.max(.35,pct)*(bm||1)));
+val=Math.max(1,Math.round(wbVal(WB.q[WB.i])*Math.max(.35,pct)*(bm||1)*.5));
 setGold(S.gold+val);wbGoldFx(val,pf,bm);
 GameHooks.emit('wbComplete',{fish:WB.q[WB.i],value:val,perfect:!!pf});
 if(WB.i<WB.q.length-1){wbLoad(WB.i+1);return}
